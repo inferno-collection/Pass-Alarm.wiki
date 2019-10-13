@@ -1,10 +1,5 @@
 # How to install Pass Alarm
-
 ***
-### Video Tutorial
-Coming Soon
-***
-
 1. [Download the latest version of the resource](https://github.com/inferno-collection/Pass-Alarm/releases).
 2. Open the top level folder "Inferno-Pass-Alarm-master".
 3. Move the "[inferno collection]" folder into your resources folder.
